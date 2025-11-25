@@ -231,6 +231,9 @@ function addTypingIndicator() {
             <span></span>
             <span></span>
         </div>
+        <div class="tool-execution-hint" style="font-size: 0.85em; color: #666; margin-top: 8px; font-style: italic;">
+            🔧 Processing... (may be calling tools)
+        </div>
     `;
 
     messagesContainer.appendChild(typingDiv);

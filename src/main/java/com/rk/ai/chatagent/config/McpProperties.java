@@ -33,6 +33,12 @@ public class McpProperties {
      */
     private boolean enableFunctionCalling = true;
 
+    /**
+     * Require user confirmation before executing tools.
+     * When true, tool calls will be intercepted and require user approval.
+     */
+    private boolean requireToolConfirmation = false;
+
     public ClientType getClientType() {
         return clientType;
     }
@@ -55,6 +61,14 @@ public class McpProperties {
 
     public void setEnableFunctionCalling(boolean enableFunctionCalling) {
         this.enableFunctionCalling = enableFunctionCalling;
+    }
+
+    public boolean isRequireToolConfirmation() {
+        return requireToolConfirmation;
+    }
+
+    public void setRequireToolConfirmation(boolean requireToolConfirmation) {
+        this.requireToolConfirmation = requireToolConfirmation;
     }
 
     public static class Server {
